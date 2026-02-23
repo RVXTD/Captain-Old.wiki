@@ -1,0 +1,1 @@
+The character that you play is the Pirate Captain of the ship. The character is this guy that has a pirate hat on and a nice pirate jacket with ragged clothes underneath. The main method that will be used for our players to move throughout our environment is by using the joystick.
